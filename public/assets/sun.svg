@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 103" fill="none" aria-hidden="true" class="sun">
+<g stroke="#c52c15" stroke-width="6.7" stroke-linecap="round"><path transform="rotate(0 55 51)" d="M55 4v12"/><path transform="rotate(25.714285714285715 55 51)" d="M55 4v12"/><path transform="rotate(51.42857142857143 55 51)" d="M55 4v12"/><path transform="rotate(77.14285714285714 55 51)" d="M55 4v12"/><path transform="rotate(102.85714285714286 55 51)" d="M55 4v12"/><path transform="rotate(128.57142857142858 55 51)" d="M55 4v12"/><path transform="rotate(154.28571428571428 55 51)" d="M55 4v12"/><path transform="rotate(180 55 51)" d="M55 4v12"/><path transform="rotate(205.71428571428572 55 51)" d="M55 4v12"/><path transform="rotate(231.42857142857142 55 51)" d="M55 4v12"/><path transform="rotate(257.14285714285717 55 51)" d="M55 4v12"/><path transform="rotate(282.85714285714283 55 51)" d="M55 4v12"/><path transform="rotate(308.57142857142856 55 51)" d="M55 4v12"/><path transform="rotate(334.2857142857143 55 51)" d="M55 4v12"/></g>
+<circle cx="55" cy="51" r="28.7" stroke="#c52c15" stroke-width="5"/>
+<g transform="rotate(-9 55 51)" fill="#c52c15">
+<path d="M21 39Q38 35 53 40Q70 36 89 39L87 44L84 45Q80 62 68 57Q62 56 59 45Q55 42 51 45Q47 60 36 57Q29 56 26 45L22 44Z"/>
+<path d="M42 62q13 13 26 0" stroke="#c52c15" stroke-width="4.5" stroke-linecap="round" fill="none"/>
+</g></svg>
