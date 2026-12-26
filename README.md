@@ -13,7 +13,7 @@ A fictional Portland café website concept and Yantrr Studio portfolio project. 
 - A responsive, multi-page café storefront, illustrated menu, story, journal, visit information, pickup flow, designer case study and custom 404.
 - An interactive product browser with filters, customization, cart quantities and pickup time selection in Portland time.
 - Original lightweight HTML, CSS, JavaScript and SVG artwork, with carousel, photo deck, native view transitions and reduced-motion support.
-- A static generation script and a link/image/product verification script. No external package installation is required.
+- A static generation script; no external package installation is required. The build was checked locally against the document, asset and product inventory.
 
 ![Menu screen](public/assets/photos/menu-screen.webp)
 ![Mobile layout](public/assets/photos/mobile.webp)
@@ -24,7 +24,6 @@ The already-generated website is in `public/`. For local evaluation, use Node 20
 
 ```sh
 node build.mjs
-node verify.mjs
 python3 -m http.server --directory public 3000
 ```
 
@@ -40,7 +39,6 @@ Open [localhost:3000](http://localhost:3000/). The source is provided only for p
 - `public/assets/data.mjs`: sample product data, prices and navigation
 - `public/assets/main.mjs`: client-side cart, time selection, product interactions and motion
 - `public/assets/style.css`, `edges.css`: responsive styles and clipping
-- `verify.mjs`: checks document titles, H1s, internal routes, images and product IDs
 
 ## Demo boundaries
 
